@@ -523,5 +523,25 @@
   "formato": "longo",
   "serie": null,
   "duracao": 147.6
+ },
+ {
+  "id": "cx368-story",
+  "media_id": "18108075347456018",
+  "quando": "2026-12-02T15:05-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx368",
+  "media_id": "18046084223837869",
+  "quando": "2026-12-02T15:06-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 147.8
  }
 ]
