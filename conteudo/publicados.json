@@ -563,5 +563,25 @@
   "formato": "longo",
   "serie": null,
   "duracao": 143.7
+ },
+ {
+  "id": "cx370-story",
+  "media_id": "18457850947124122",
+  "quando": "2026-12-04T08:31-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx370",
+  "media_id": "18107954654021702",
+  "quando": "2026-12-04T08:32-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 148.7
  }
 ]
