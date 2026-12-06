@@ -603,5 +603,25 @@
   "formato": "longo",
   "serie": null,
   "duracao": 146.4
+ },
+ {
+  "id": "cx372-story",
+  "media_id": "18654342493054502",
+  "quando": "2026-12-06T00:46-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx372",
+  "media_id": "17896013076686545",
+  "quando": "2026-12-06T00:47-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 147.7
  }
 ]
