@@ -26,11 +26,11 @@ jobs:
           python - >> $GITHUB_OUTPUT <<'PY'
           import json
           from src import fila
-          from motor.corridas_1min import CATALOGO, ID_INICIAL
+          from motor.corridas_1min import CATALOGO, id_do_indice
           publicados = fila.ids_publicados()
           print(f"restantes={len([e for e in fila.episodios() if e not in publicados])}")
           causos = json.loads(CATALOGO.read_text(encoding='utf-8'))
-          faltam = sum(f'cx{ID_INICIAL+i:03d}' not in publicados for i in range(len(causos)))
+          faltam = sum(id_do_indice(i) not in publicados for i in range(len(causos)))
           print(f"causos_restantes={faltam}")
           PY
       - name: Avisar reserva baixa

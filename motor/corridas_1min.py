@@ -15,6 +15,23 @@ EPISODIOS = RAIZ / "episodios"
 PUBLICADOS = RAIZ / "conteudo" / "publicados.json"
 ID_INICIAL = 500
 FORMATO = "corrida_1min"
+# cx500-cx511 já foram usados por este formato. cx512 em diante foi ocupado
+# pelos diálogos (compilar_roteiros.py), o que travava a reserva com
+# "ID reservado já ocupado por outro formato". Do 13º causo em diante a
+# Corrida de 1 Minuto usa uma faixa própria, longe da numeração dos diálogos.
+PRIMEIROS_NA_FAIXA_ANTIGA = 12
+ID_FAIXA_PROPRIA = 800
+
+
+def id_do_indice(indice: int) -> str:
+    """ID estável (3 dígitos) do causo de posição `indice` no catálogo."""
+    if indice < PRIMEIROS_NA_FAIXA_ANTIGA:
+        n = ID_INICIAL + indice
+    else:
+        n = ID_FAIXA_PROPRIA + indice - PRIMEIROS_NA_FAIXA_ANTIGA
+    if n > 989:
+        raise ValueError("Faixa de IDs da Corrida de 1 Minuto esgotada")
+    return f"cx{n:03d}"
 
 
 def montar(item: dict, indice: int) -> dict:
@@ -27,8 +44,7 @@ def montar(item: dict, indice: int) -> dict:
         raise ValueError(f"Causo {item['chave']}: {total_palavras} palavras fora da faixa")
     if not item["cta_envio"].lower().startswith("manda pra quem"):
         raise ValueError(f"Causo {item['chave']}: CTA precisa convidar ao envio")
-    n = ID_INICIAL + indice
-    ep_id = f"cx{n:03d}"
+    ep_id = id_do_indice(indice)
     titulo = item["titulo"].strip()
     convite = item["cta_envio"].strip()
     legenda = (
@@ -44,7 +60,7 @@ def montar(item: dict, indice: int) -> dict:
         for i, fala in enumerate(falas)
     ]
     return {
-        "id": ep_id, "ep": n, "avulso": True, "preview_only": False,
+        "id": ep_id, "ep": int(ep_id[2:]), "avulso": True, "preview_only": False,
         "formato": FORMATO, "serie": "Corrida de 1 Minuto",
         "causo_chave": item["chave"], "ficcao_original": True,
         "titulo": titulo, "categoria": "humor_cotidiano",
@@ -86,7 +102,7 @@ def gerar_estoque(minimo: int = 3, *, catalogo: Path = CATALOGO,
     ledger = json.loads(publicados.read_text(encoding="utf-8")) if publicados.exists() else []
     feitos = {p["id"] for p in ledger if not p.get("ensaio")}
     episodios.mkdir(parents=True, exist_ok=True)
-    ids = [f"cx{ID_INICIAL+i:03d}" for i in range(len(itens))]
+    ids = [id_do_indice(i) for i in range(len(itens))]
     existentes = {ep_id for ep_id in ids if (episodios / f"{ep_id}.json").exists()}
     # Conflitos devem falhar, nunca substituir um roteiro do canal.
     for ep_id in existentes:
