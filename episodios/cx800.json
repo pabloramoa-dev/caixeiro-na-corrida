@@ -1,0 +1,67 @@
+{
+  "id": "cx800",
+  "ep": 800,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-013",
+  "ficcao_original": true,
+  "titulo": "O PRESENTE COM INSTRUÇÕES",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem merecia um botão de silêncio.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O PRESENTE COM INSTRUÇÕES\nUm senhor entrou com uma caixa de presente pequena e perguntou se eu já tinha visto alguém pedir manual de instruções para aniversário.\n\nManda pra quem merecia um botão de silêncio.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O PRESENTE COM INSTRUÇÕES. Manda pra quem merecia um botão de silêncio. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um senhor entrou com uma caixa de presente pequena e perguntou se eu já tinha visto alguém pedir manual de instruções para aniversário.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele contou que a esposa sempre reclamava que os presentes dele vinham sem contexto, então resolveu escrever um bilhete.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "No cartão estava escrito: este presente é para você usar quando eu começar a falar demais durante o jogo.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu pensei que fossem fones de ouvido, mas ele revelou que tinha comprado um botão enorme escrito silêncio.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando chegamos, a esposa apertou o botão antes mesmo de tirar o plástico e fez uma cara de vitória.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu nunca vi um presente ser testado tão rápido, e o senhor nem conseguiu explicar como funcionava.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
