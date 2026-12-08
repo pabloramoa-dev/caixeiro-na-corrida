@@ -1,0 +1,67 @@
+{
+  "id": "cx801",
+  "ep": 801,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-014",
+  "ficcao_original": true,
+  "titulo": "A MALA COM RODINHAS BARULHENTAS",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem tem mala que anuncia chegada.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | A MALA COM RODINHAS BARULHENTAS\nUma passageira entrou com uma mala que fazia um barulho de escola de samba toda vez que alguém a puxava.\n\nManda pra quem tem mala que anuncia chegada.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: A MALA COM RODINHAS BARULHENTAS. Manda pra quem tem mala que anuncia chegada. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Uma passageira entrou com uma mala que fazia um barulho de escola de samba toda vez que alguém a puxava.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela pediu desculpas e disse que tinha mandado consertar as rodinhas, mas o mecânico jurou que era só lubrificar.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "No primeiro semáforo, a mala começou a vibrar e o barulho ficou ainda mais alto, como se marcasse o ritmo da viagem.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando chegamos ao hotel, o recepcionista ouviu a mala vindo pelo corredor e apareceu batendo palma.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele perguntou se a escola de samba já tinha feito o check-in e disse que faltava só a bateria.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "A passageira riu, levantou a mala no colo e falou que pelo menos a viagem já tinha trilha sonora.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
