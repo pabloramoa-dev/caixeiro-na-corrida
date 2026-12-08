@@ -643,5 +643,19 @@
   "formato": "longo",
   "serie": null,
   "duracao": 149.4
+ },
+ {
+  "id": "cx510",
+  "media_id": "17930117793202816",
+  "quando": "2026-12-08T00:59-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "almoco",
+  "dia_teste": null,
+  "formato": "curto",
+  "serie": "Corrida de 1 Minuto",
+  "duracao": 44.9
  }
 ]
