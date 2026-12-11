@@ -1,4 +1,6 @@
 {
+  "dialogo": false,
+  "voz_passageiro": null,
   "motor": "hyperframes",
   "versao": "caixeiro-hyperframes-6-gancho-reenganche-cinema2d-marcha-marca-caixeiro",
   "fotos": 0,
@@ -9,7 +11,7 @@
   ],
   "fps": 30,
   "voz": "pm_alex:0.62+pm_santa:0.38",
-  "audio": "pedalboard",
+  "audio": "ffmpeg",
   "sfx": 16,
   "visual": "v4",
   "lip": "rhubarb",
