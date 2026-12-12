@@ -677,5 +677,19 @@
   "formato": "longo",
   "serie": null,
   "duracao": 145.6
+ },
+ {
+  "id": "cx511",
+  "media_id": "17915514525309196",
+  "quando": "2026-12-12T04:24-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "almoco",
+  "dia_teste": null,
+  "formato": "curto",
+  "serie": "Corrida de 1 Minuto",
+  "duracao": 45.2
  }
 ]
