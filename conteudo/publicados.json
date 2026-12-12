@@ -691,5 +691,25 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 45.2
+ },
+ {
+  "id": "cx375-story",
+  "media_id": "18024739343732473",
+  "quando": "2026-12-12T09:16-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx375",
+  "media_id": "18071564831793944",
+  "quando": "2026-12-12T09:17-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 148.7
  }
 ]
