@@ -1,0 +1,67 @@
+{
+  "id": "cx802",
+  "ep": 802,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-015",
+  "ficcao_original": true,
+  "titulo": "A PIZZA QUE FOI À ACADEMIA",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem inventa desculpa pra comer pizza.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | A PIZZA QUE FOI À ACADEMIA\nUm rapaz entrou carregando uma caixa de pizza e pediu para eu parar bem na porta de uma academia.\n\nManda pra quem inventa desculpa pra comer pizza.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: A PIZZA QUE FOI À ACADEMIA. Manda pra quem inventa desculpa pra comer pizza. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um rapaz entrou carregando uma caixa de pizza e pediu para eu parar bem na porta de uma academia.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele contou que a irmã tinha prometido começar a treinar naquele dia, mas ainda não sabia como dar a notícia para o personal.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu imaginei uma brincadeira de aniversário, até que ele mostrou a mensagem: traz a pizza que eu esqueci a marmita.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Na porta, a irmã saiu de roupa de ginástica, pegou a caixa e tentou escondê-la atrás de uma garrafa de água.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O treinador passou ao lado, sentiu o cheiro e perguntou quem tinha inaugurado a lanchonete dentro do vestiário.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela respondeu que estava só treinando o equilíbrio, porque ninguém derruba uma pizza na frente de testemunhas.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
