@@ -725,5 +725,25 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 46.4
+ },
+ {
+  "id": "cx376-story",
+  "media_id": "17973793622964817",
+  "quando": "2026-12-13T06:58-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx376",
+  "media_id": "18078764105484323",
+  "quando": "2026-12-13T06:59-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 143.4
  }
 ]
