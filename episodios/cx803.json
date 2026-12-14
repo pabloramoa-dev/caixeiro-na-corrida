@@ -1,0 +1,67 @@
+{
+  "id": "cx803",
+  "ep": 803,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-016",
+  "ficcao_original": true,
+  "titulo": "O BUQUÊ DE CEBOLINHA",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem demonstra amor com comida.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O BUQUÊ DE CEBOLINHA\nUm senhor entrou com um buquê verde lindo, enrolado em papel dourado, e disse que era surpresa para a esposa.\n\nManda pra quem demonstra amor com comida.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O BUQUÊ DE CEBOLINHA. Manda pra quem demonstra amor com comida. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um senhor entrou com um buquê verde lindo, enrolado em papel dourado, e disse que era surpresa para a esposa.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu elogiei as flores e ele me corrigiu: não são flores, é cebolinha fresca da horta que ela vive pedindo.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Fiquei imaginando a reação dela, porque o buquê era tão caprichado que merecia até fotografia na porta de casa.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando chegamos, a esposa abriu a porta, viu o papel dourado e perguntou se era aniversário de casamento.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele explicou que era só o tempero do almoço, e ela respondeu que finalmente tinha encontrado um homem romântico e útil.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Antes de entrar, ele piscou pra mim e falou que, no mês seguinte, planejava aparecer com um vaso de salsinha.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
