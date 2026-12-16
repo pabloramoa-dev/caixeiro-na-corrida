@@ -799,5 +799,19 @@
   "formato": "longo",
   "serie": null,
   "duracao": 144.7
+ },
+ {
+  "id": "cx802",
+  "media_id": "18137120920826705",
+  "quando": "2026-12-16T04:18-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "almoco",
+  "dia_teste": null,
+  "formato": "curto",
+  "serie": "Corrida de 1 Minuto",
+  "duracao": 46.6
  }
 ]
