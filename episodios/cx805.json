@@ -1,0 +1,67 @@
+{
+  "id": "cx805",
+  "ep": 805,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-018",
+  "ficcao_original": true,
+  "titulo": "O ANIVERSÁRIO DO DESPERTADOR",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem acorda antes do próprio despertador.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O ANIVERSÁRIO DO DESPERTADOR\nUm homem embarcou com um despertador embrulhado em papel de presente e me pediu para chegar antes das oito em ponto.\n\nManda pra quem acorda antes do próprio despertador.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O ANIVERSÁRIO DO DESPERTADOR. Manda pra quem acorda antes do próprio despertador. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um homem embarcou com um despertador embrulhado em papel de presente e me pediu para chegar antes das oito em ponto.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele falou que era aniversário do colega de trabalho que nunca perdia a hora, mesmo chegando cedo demais a todas as reuniões.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "No caminho, o relógio começou a tocar sozinho dentro da caixa e ninguém conseguia achar o botão para desligar.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Chegamos ao escritório com o alarme tocando tão alto que o segurança veio perguntar se havia uma emergência.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O aniversariante recebeu o presente, desligou o alarme de primeira e disse que já sabia a hora exata da surpresa.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O homem suspirou: comprei um relógio para surpreender alguém que já estava esperando desde ontem.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
