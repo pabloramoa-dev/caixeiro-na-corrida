@@ -1,0 +1,67 @@
+{
+  "id": "cx806",
+  "ep": 806,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-019",
+  "ficcao_original": true,
+  "titulo": "O SENHOR DAS SACOLAS COLORIDAS",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem perde o controle dos presentes.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O SENHOR DAS SACOLAS COLORIDAS\nPeguei um passageiro com cinco sacolas coloridas e uma preocupação: ele não podia entregar a sacola errada para nenhuma pessoa.\n\nManda pra quem perde o controle dos presentes.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O SENHOR DAS SACOLAS COLORIDAS. Manda pra quem perde o controle dos presentes. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Peguei um passageiro com cinco sacolas coloridas e uma preocupação: ele não podia entregar a sacola errada para nenhuma pessoa.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele tinha separado pequenos presentes para os netos e escreveu pistas em papel, mas esqueceu de colocar os nomes.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Durante a corrida, me pediu ajuda para descobrir qual sacola era de quem sem abrir os embrulhos.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Chegando à casa, os netos correram para a porta e começaram a trocar as sacolas entre si como num jogo de adivinhação.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O senhor desistiu, abriu uma delas e descobriu que tinha guardado ali o próprio lanche do caminho.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele me ofereceu um biscoito e falou que o único presente que estava com etiqueta certa era a fome.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
