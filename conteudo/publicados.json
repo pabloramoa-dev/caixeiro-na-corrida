@@ -847,5 +847,19 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 44.5
+ },
+ {
+  "id": "cx804",
+  "media_id": "18131108536913980",
+  "quando": "2026-12-18T16:29-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "almoco",
+  "dia_teste": null,
+  "formato": "curto",
+  "serie": "Corrida de 1 Minuto",
+  "duracao": 46.7
  }
 ]
