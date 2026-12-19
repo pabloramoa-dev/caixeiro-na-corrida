@@ -861,5 +861,25 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 46.7
+ },
+ {
+  "id": "cx380-story",
+  "media_id": "18000650897840104",
+  "quando": "2026-12-18T22:59-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx380",
+  "media_id": "18122937830100609",
+  "quando": "2026-12-18T23:00-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 148.4
  }
 ]
