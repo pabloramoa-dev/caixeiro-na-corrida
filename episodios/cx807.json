@@ -1,0 +1,67 @@
+{
+  "id": "cx807",
+  "ep": 807,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-020",
+  "ficcao_original": true,
+  "titulo": "A SENHORA DA CAMPANHA DO SILÊNCIO",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem pede silêncio com o celular gritando.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | A SENHORA DA CAMPANHA DO SILÊNCIO\nUma passageira entrou com uma placa escrita silêncio, por favor, e pediu para eu evitar buzinas durante todo o percurso.\n\nManda pra quem pede silêncio com o celular gritando.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: A SENHORA DA CAMPANHA DO SILÊNCIO. Manda pra quem pede silêncio com o celular gritando. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Uma passageira entrou com uma placa escrita silêncio, por favor, e pediu para eu evitar buzinas durante todo o percurso.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela explicou que faria uma palestra sobre tranquilidade no bairro e estava treinando ficar calma em qualquer situação.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu concordei, mas o telefone dela começou a tocar com um toque de galinha cacarejando que parecia acordar a rua inteira.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela tentava atender sem derrubar a placa, enquanto o celular insistia em anunciar o show da galinha.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando finalmente desligou, perguntou se eu tinha ouvido alguma coisa, e nós dois começamos a rir.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Na despedida, ela admitiu que a primeira lição da palestra seria aprender a colocar o celular no silencioso.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
