@@ -1,0 +1,67 @@
+{
+  "id": "cx804",
+  "ep": 804,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-017",
+  "ficcao_original": true,
+  "titulo": "O TÊNIS QUE QUERIA PASSEAR",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem inventa brincadeira com qualquer coisa.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O TÊNIS QUE QUERIA PASSEAR\nUma senhora entrou com um tênis amarrado numa coleira e me avisou que estava levando o bichinho para passear.\n\nManda pra quem inventa brincadeira com qualquer coisa.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O TÊNIS QUE QUERIA PASSEAR. Manda pra quem inventa brincadeira com qualquer coisa. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Uma senhora entrou com um tênis amarrado numa coleira e me avisou que estava levando o bichinho para passear.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Olhei duas vezes pelo retrovisor, porque era mesmo um tênis velho, de sola gasta, arrastando devagar pelo tapete.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela contou que a neta tinha feito um trabalho de escola sobre reaproveitamento e batizado o projeto de Tênisauro.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Chegamos à escola e a professora abriu um sorriso enorme quando viu a invenção desfilando pelo estacionamento.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Uma criança perguntou se o Tênisauro mordia, e a senhora respondeu que só pegava no pé de quem deixasse lixo na rua.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Saí de lá achando que aquele tênis tinha tido uma vida social mais movimentada que a minha semana inteira.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}

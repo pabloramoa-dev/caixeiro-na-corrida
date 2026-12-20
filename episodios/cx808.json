@@ -1,0 +1,67 @@
+{
+  "id": "cx808",
+  "ep": 808,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-021",
+  "ficcao_original": true,
+  "titulo": "O MAPA DO TESOURO DO CONDOMÍNIO",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem transforma tarefa em aventura.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O MAPA DO TESOURO DO CONDOMÍNIO\nUm garoto entrou com o avô e um mapa desenhado à mão, dizendo que estavam atrás do tesouro mais importante do condomínio.\n\nManda pra quem transforma tarefa em aventura.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O MAPA DO TESOURO DO CONDOMÍNIO. Manda pra quem transforma tarefa em aventura. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um garoto entrou com o avô e um mapa desenhado à mão, dizendo que estavam atrás do tesouro mais importante do condomínio.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O avô cochichou que a pista falava de uma torre, um portão azul e um dragão que dormia depois do almoço.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu achei uma aventura e fui acompanhando as ruas, enquanto os dois discutiam o significado daquela criatura misteriosa.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Chegando ao portão, apareceu o porteiro de camisa vermelha, bocejando e segurando uma bandeja de salgadinhos.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O menino apontou: é o dragão! O porteiro riu e entregou o tesouro, uma caixa de pão de queijo quentinho.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O avô confessou que inventou a aventura porque o neto sempre dizia que ir à padaria era uma missão chata.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
