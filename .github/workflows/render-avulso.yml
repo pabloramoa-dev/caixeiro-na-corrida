@@ -96,7 +96,7 @@ jobs:
             saida_reels/${{ steps.alvo.outputs.id }}.mp4
             saida_reels/${{ steps.alvo.outputs.id }}-capa.jpg
             saida_reels/${{ steps.alvo.outputs.id }}-render.json
-          retention-days: 7
+          retention-days: 3
       - name: Guardar mídia na Release
         env:
           GH_TOKEN: ${{ github.token }}

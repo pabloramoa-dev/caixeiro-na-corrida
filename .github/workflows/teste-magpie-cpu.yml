@@ -60,4 +60,4 @@ jobs:
           name: piloto-nvidia-magpie-caixeiro
           path: saida/
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 3

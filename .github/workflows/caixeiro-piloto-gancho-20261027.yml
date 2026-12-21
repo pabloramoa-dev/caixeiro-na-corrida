@@ -89,5 +89,5 @@ jobs:
             saida/cx-piloto-gancho-20261027/render.json
             saida/cx-piloto-gancho-20261027/ep.json
             saida/cx-piloto-gancho-20261027/capa.jpg
-          retention-days: 7
+          retention-days: 3
           if-no-files-found: warn

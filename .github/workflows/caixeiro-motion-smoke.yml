@@ -69,4 +69,4 @@ jobs:
           path: |
             saida/cx-motion-smoke-20261027/cx-motion-smoke-20261027.mp4
             saida/cx-motion-smoke-20261027/render.json
-          retention-days: 5
+          retention-days: 3

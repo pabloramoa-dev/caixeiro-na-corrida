@@ -85,7 +85,7 @@ jobs:
             previews/cx328.mp4
             previews/cx328-amostra.jpg
             previews/cx328-validacao.json
-          retention-days: 7
+          retention-days: 3
       - name: Entregar a prévia pela Release
         env:
           GH_TOKEN: ${{ github.token }}
