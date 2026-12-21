@@ -1,0 +1,67 @@
+{
+  "id": "cx809",
+  "ep": 809,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-022",
+  "ficcao_original": true,
+  "titulo": "O ÓCULOS DE SOL DA MEIA-NOITE",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem se prepara demais pra uma surpresa.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O ÓCULOS DE SOL DA MEIA-NOITE\nMeu passageiro entrou de óculos escuros à noite e disse que precisava manter um disfarce até chegar à festa surpresa.\n\nManda pra quem se prepara demais pra uma surpresa.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O ÓCULOS DE SOL DA MEIA-NOITE. Manda pra quem se prepara demais pra uma surpresa. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Meu passageiro entrou de óculos escuros à noite e disse que precisava manter um disfarce até chegar à festa surpresa.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Perguntei se alguém o estava procurando, e ele respondeu que era melhor não dizer o nome em voz alta.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "No caminho, começou a receber mensagens de amigos perguntando por que ele ainda não tinha chegado à própria festa.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando paramos, ele tirou o óculos, olhou a decoração e descobriu que era o único convidado fantasiado.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Os amigos gritaram surpresa, e ele respondeu que sabia de tudo, só não sabia que a surpresa tinha dress code.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu fui embora imaginando que ele passou mais tempo planejando o disfarce do que escolhendo o presente.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
