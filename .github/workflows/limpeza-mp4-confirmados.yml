@@ -125,12 +125,15 @@ jobs:
               f.write("### Simulação\n\n```json\n" + json.dumps(report, indent=2, ensure_ascii=False) + "\n```\n")
           if os.environ.get("APLICAR") == "true":
               removed = 0
+              removed_bytes = 0
               for a in eligible:
                   current = api(f"repos/{repo}/releases/assets/{a['id']}")
                   if not old(current) or any(current.get(k) != a.get(k) for k in ("name","size","updated_at","digest","browser_download_url")):
                       continue
                   subprocess.run(["gh","api","--method","DELETE",f"repos/{repo}/releases/assets/{a['id']}"], check=True)
                   removed += 1
+                  removed_bytes += int(a["size"])
+              print(json.dumps({"mp4s_excluidos": removed, "bytes_excluidos": removed_bytes}), flush=True)
               with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
-                  f.write(f"\nMP4s excluídos: {removed}\n")
+                  f.write(f"\nMP4s excluídos: {removed}; bytes excluídos: {removed_bytes}\n")
           PY
