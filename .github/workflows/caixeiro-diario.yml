@@ -8,6 +8,8 @@ on:
   schedule:
     - cron: "0 15 * * *"   # 12:00 em Brasília (UTC-3)
     - cron: "0 23 * * *"   # 20:00 em Brasília (UTC-3)
+    - cron: "37 15 * * *"  # reserva 12:37; não duplica slot confirmado
+    - cron: "37 23 * * *"  # reserva 20:37; não duplica slot confirmado
   workflow_dispatch:
     inputs:
       horario:
@@ -31,6 +33,7 @@ jobs:
   estoque:
     runs-on: ubuntu-latest
     outputs:
+      devido: ${{ steps.gate.outputs.devido }}
       precisa: ${{ steps.e.outputs.precisa }}
       horario: ${{ steps.e.outputs.horario }}
       formato: ${{ steps.e.outputs.formato }}
@@ -41,8 +44,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validar horário e recibo antes de abastecer
+        id: gate
+        env:
+          EVENTO: ${{ github.event_name }}
+          HORARIO: ${{ inputs.horario || ((github.event.schedule == '0 15 * * *' || github.event.schedule == '37 15 * * *') && 'almoco' || 'noite') }}
+        run: |
+          python - <<'PY'
+          import os
+          from src import fila
+          h = os.environ['HORARIO']
+          agora = fila.datetime.now(fila.BRT)
+          if h not in ('almoco','noite'):
+              raise ValueError('Horário inválido')
+          janela = (12 <= agora.hour < 20) if h == 'almoco' else (20 <= agora.hour < 24)
+          saiu = any(not r.get('ensaio') and r.get('horario') == h and str(r.get('quando','')).startswith(str(agora.date())) for r in fila.ler_publicados())
+          devido = os.environ['EVENTO'] != 'schedule' or (janela and not saiu)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'horario={h}\ndevido={str(devido).lower()}\n')
+          print(f'Slot {h}, janela={janela}, recibo={saiu}, executar={devido}')
+          PY
       - name: Abastecer causos originais do almoço sem repetir histórias
-        if: ${{ (inputs.horario == 'almoco') || (github.event_name == 'schedule' && github.event.schedule == '0 15 * * *') }}
+        if: steps.gate.outputs.devido == 'true' && steps.gate.outputs.horario == 'almoco'
         run: |
           python -m motor.corridas_1min --minimo 3
           git config user.name "caixeiro-bot"
@@ -53,11 +76,14 @@ jobs:
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin main && exit 0; sleep 6; done
           exit 1
       - id: e
+        if: steps.gate.outputs.devido == 'true'
+        env:
+          HORARIO: ${{ steps.gate.outputs.horario }}
         run: |
           python - <<'PY'
           import os
           from src import fila
-          horario = "${{ inputs.horario || '' }}" or ("almoco" if "${{ github.event.schedule }}" == "0 15 * * *" else "noite")
+          horario = os.environ["HORARIO"]
           formato = "corrida_1min" if horario == "almoco" else "longo"
           prox = fila.proximo(horario)
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
@@ -69,7 +95,7 @@ jobs:
 
   render_antes:
     needs: estoque
-    if: needs.estoque.outputs.precisa == 'true'
+    if: needs.estoque.outputs.devido == 'true' && needs.estoque.outputs.precisa == 'true'
     uses: ./.github/workflows/produzir.yml
     with:
       limite: "1"
@@ -79,7 +105,7 @@ jobs:
 
   publicar:
     needs: [estoque, render_antes]
-    if: ${{ always() && needs.estoque.result == 'success' && (needs.render_antes.result == 'success' || needs.render_antes.result == 'skipped') }}
+    if: ${{ always() && needs.estoque.result == 'success' && needs.estoque.outputs.devido == 'true' && (needs.render_antes.result == 'success' || needs.render_antes.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -101,6 +127,7 @@ jobs:
           GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
           PUBLICAR_ATIVO: "true"
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          CAIXEIRO_AGENDADO: ${{ github.event_name == 'schedule' && '1' || '0' }}
         run: python -m src.publicar --horario ${{ needs.estoque.outputs.horario }}
       - name: Registrar no histórico
         if: always()

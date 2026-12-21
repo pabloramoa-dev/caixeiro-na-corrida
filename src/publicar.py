@@ -41,7 +41,13 @@ def main() -> int:
 
     dry = config._flag("DRY_RUN", "true")
     ig_ligado = config._flag("PUBLICAR_ATIVO", "false") and not dry
-    hoje = fila.datetime.now(fila.BRT).date()
+    agora = fila.datetime.now(fila.BRT)
+    hoje = agora.date()
+    if config._flag("CAIXEIRO_AGENDADO", "false") and not dry:
+        janela = (12 <= agora.hour < 20) if a.horario == "almoco" else (20 <= agora.hour < 24)
+        if not janela:
+            print(f"::warning::Disparo atrasado de {a.horario}, fora da janela do dia; nada publicado.")
+            return 0
     if a.horario == "manha":
         print("Horário da manhã desativado; a agenda é 12h e 20h.")
         return 0
