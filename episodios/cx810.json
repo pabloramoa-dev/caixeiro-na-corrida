@@ -1,0 +1,67 @@
+{
+  "id": "cx810",
+  "ep": 810,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-023",
+  "ficcao_original": true,
+  "titulo": "O ABACAXI COM CERTIFICADO",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem faz cerimônia por qualquer motivo.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O ABACAXI COM CERTIFICADO\nUma moça embarcou segurando um abacaxi com fita azul e falou que estava levando o funcionário do mês para receber homenagem.\n\nManda pra quem faz cerimônia por qualquer motivo.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O ABACAXI COM CERTIFICADO. Manda pra quem faz cerimônia por qualquer motivo. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Uma moça embarcou segurando um abacaxi com fita azul e falou que estava levando o funcionário do mês para receber homenagem.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu perguntei se era brincadeira, mas ela mostrou um certificado emoldurado com assinatura, carimbo e até uma foto da fruta.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela explicou que na feira da família todo mundo ganhava um apelido, e o abacaxi tinha sobrevivido a três mudanças de banca.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Chegamos e o pai dela apareceu com uma gravata pronta para colocar no homenageado de casca espinhosa.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Na hora da foto, a fita escorregou e o abacaxi rolou para debaixo da mesa, causando um susto em todo mundo.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O pai levantou a fruta e anunciou que o funcionário do mês também tinha direito a férias, mas só depois da sobremesa.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
