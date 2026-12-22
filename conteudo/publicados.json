@@ -963,5 +963,19 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 46.2
+ },
+ {
+  "id": "cx808",
+  "media_id": "18124715869765619",
+  "quando": "2026-12-22T17:54-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "almoco",
+  "dia_teste": null,
+  "formato": "curto",
+  "serie": "Corrida de 1 Minuto",
+  "duracao": 45.9
  }
 ]
