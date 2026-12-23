@@ -1,0 +1,67 @@
+{
+  "id": "cx811",
+  "ep": 811,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-024",
+  "ficcao_original": true,
+  "titulo": "A CONFUSÃO DO NOME NO CAFÉ",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem já ganhou apelido sem querer.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | A CONFUSÃO DO NOME NO CAFÉ\nUma moça entrou no meu carro com um copo de café e disse que tinha acabado de ganhar um nome novo sem pedir.\n\nManda pra quem já ganhou apelido sem querer.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: A CONFUSÃO DO NOME NO CAFÉ. Manda pra quem já ganhou apelido sem querer. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Uma moça entrou no meu carro com um copo de café e disse que tinha acabado de ganhar um nome novo sem pedir.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Na cafeteria, perguntaram o nome para escrever na tampa, mas o barista ouviu errado por causa do barulho da máquina.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela se chama Daniela, só que o copo veio escrito Donatela, com um desenho de coroa e duas estrelinhas.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "No meio da corrida, recebeu uma ligação do trabalho e se apresentou sem querer como Donatela.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando percebeu, tapou o rosto, começou a rir e disse que agora precisava atualizar o crachá antes que alguém descobrisse.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu respondi que o café pelo menos tinha dado uma promoção instantânea, porque Donatela parecia nome de diretora de novela.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
