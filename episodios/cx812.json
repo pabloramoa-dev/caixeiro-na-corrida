@@ -1,0 +1,67 @@
+{
+  "id": "cx812",
+  "ep": 812,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-025",
+  "ficcao_original": true,
+  "titulo": "O AVÔ E O TROFÉU DE PLÁSTICO",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem comemora cada pequena conquista.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O AVÔ E O TROFÉU DE PLÁSTICO\nUm avô entrou com um troféu de plástico enorme e me pediu uma corrida rápida porque precisava chegar antes do neto.\n\nManda pra quem comemora cada pequena conquista.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O AVÔ E O TROFÉU DE PLÁSTICO. Manda pra quem comemora cada pequena conquista. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um avô entrou com um troféu de plástico enorme e me pediu uma corrida rápida porque precisava chegar antes do neto.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele contou que o menino tinha aprendido a amarrar o cadarço sozinho e a família resolveu organizar uma cerimônia de premiação.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "No caminho, o avô ensaiou um discurso tão emocionado que quase começou a agradecer ao fabricante do tênis.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Na chegada, o neto apareceu de chinelo, sem cadarço nenhum, e perguntou se ainda podia receber a medalha.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O avô respondeu que sim, porque a conquista continuava valendo mesmo quando o atleta estava de folga.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu achei justo: é o primeiro campeonato da história em que o vencedor ganhou sem sequer precisar usar o uniforme.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
