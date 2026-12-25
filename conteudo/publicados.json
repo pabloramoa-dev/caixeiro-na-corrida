@@ -1005,5 +1005,19 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 47.5
+ },
+ {
+  "id": "cx811",
+  "media_id": "17994620073089132",
+  "quando": "2026-12-25T17:25-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "almoco",
+  "dia_teste": null,
+  "formato": "curto",
+  "serie": "Corrida de 1 Minuto",
+  "duracao": 45.5
  }
 ]
