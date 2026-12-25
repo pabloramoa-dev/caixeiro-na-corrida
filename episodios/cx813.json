@@ -1,0 +1,67 @@
+{
+  "id": "cx813",
+  "ep": 813,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-026",
+  "ficcao_original": true,
+  "titulo": "O LANCHE MISTERIOSO DO ESCRITÓRIO",
+  "categoria": "humor_cotidiano",
+  "cenario": "noite",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem trocaria reunião por pão de queijo.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | O LANCHE MISTERIOSO DO ESCRITÓRIO\nUm homem entrou com uma bolsa térmica e me pediu silêncio porque estava levando a atração principal de uma reunião.\n\nManda pra quem trocaria reunião por pão de queijo.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: O LANCHE MISTERIOSO DO ESCRITÓRIO. Manda pra quem trocaria reunião por pão de queijo. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Um homem entrou com uma bolsa térmica e me pediu silêncio porque estava levando a atração principal de uma reunião.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ele trabalhava num escritório onde ninguém aguentava mais reuniões que podiam ser resolvidas por mensagem.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Quando chegou, abriu a bolsa e mostrou uma bandeja enorme de pão de queijo, dizendo que aquilo era sua apresentação.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O chefe perguntou onde estavam os slides, e ele respondeu que tinha preparado tudo em formato comestível para economizar tempo.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Segundo ele, cada pão de queijo representava um tópico; bastava terminar o lanche para encerrar a reunião.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu não vi o resultado, mas a última mensagem dele dizia que nunca tinha conseguido tantos votos a favor de uma pauta.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
