@@ -1019,5 +1019,25 @@
   "formato": "curto",
   "serie": "Corrida de 1 Minuto",
   "duracao": 45.5
+ },
+ {
+  "id": "cx383-story",
+  "media_id": "18115239976903730",
+  "quando": "2026-12-25T23:50-03:00",
+  "ensaio": false
+ },
+ {
+  "id": "cx383",
+  "media_id": "17939932701144580",
+  "quando": "2026-12-25T23:51-03:00",
+  "ensaio": false,
+  "instagram": true,
+  "telegram": true,
+  "whatsapp": false,
+  "horario": "noite",
+  "dia_teste": null,
+  "formato": "longo",
+  "serie": null,
+  "duracao": 147.8
  }
 ]
