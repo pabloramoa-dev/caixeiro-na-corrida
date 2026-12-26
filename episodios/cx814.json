@@ -1,0 +1,67 @@
+{
+  "id": "cx814",
+  "ep": 814,
+  "avulso": true,
+  "preview_only": false,
+  "formato": "corrida_1min",
+  "serie": "Corrida de 1 Minuto",
+  "causo_chave": "humor-027",
+  "ficcao_original": true,
+  "titulo": "A CARTA AO PRÓPRIO GATO",
+  "categoria": "humor_cotidiano",
+  "cenario": "dia",
+  "visual_style": "cinematic_2d",
+  "cta_envio": "Manda pra quem precisa pedir desculpa até pro gato.",
+  "legenda_post": "🚕 CORRIDA DE 1 MINUTO | A CARTA AO PRÓPRIO GATO\nUma senhora entrou com um envelope perfumado e explicou que precisava entregar uma carta de desculpas ao gato da irmã.\n\nManda pra quem precisa pedir desculpa até pro gato.\n\nHistória de ficção.\n\n#CorridaDe1Minuto #CaixeiroNaCorrida #Humor #MotoristaDeAplicativo #ReelsBrasil",
+  "legenda_tiktok": "🚕 Corrida de 1 Minuto: A CARTA AO PRÓPRIO GATO. Manda pra quem precisa pedir desculpa até pro gato. História de ficção. #CorridaDe1Minuto #CaixeiroNaCorrida #Humor #Storytime",
+  "batidas": [
+    {
+      "fala": "Uma senhora entrou com um envelope perfumado e explicou que precisava entregar uma carta de desculpas ao gato da irmã.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Eu perguntei se o bichano sabia ler, e ela respondeu que não, mas a irmã estava muito ofendida por ele.",
+      "expr": "desconfiada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Ela contou que tinha chamado o gato de preguiçoso na frente da família, e desde então a irmã exigia retratação pública.",
+      "expr": "neutra",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Chegamos e a irmã leu a carta em voz alta enquanto o gato dormia atravessado numa cadeira.",
+      "expr": "chocada",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "Na última frase, a senhora prometia nunca mais questionar a dedicação dele à arte de descansar.",
+      "expr": "rindo",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    },
+    {
+      "fala": "O gato bocejou, virou de lado e eu concluí que tinha aceitado o pedido, mas não abriria mão da soneca.",
+      "expr": "ironica",
+      "arte": [
+        "foto"
+      ],
+      "destaque": []
+    }
+  ]
+}
